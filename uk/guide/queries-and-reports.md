@@ -75,6 +75,22 @@ var recent = from d in Data.Documents.Receipt
 - параметри й фільтри;
 - варіанти, які користувач зберігає для себе.
 
+Компонувальник може читати одразу кілька **наборів даних**. Тоді його запит — пакет: вибірки
+названі через `ONTO` і пов'язані в розділі `LINK`, а налаштування стоять над тим, що дає зв'язок.
+Поле називається за своїм набором:
+
+```sql
+SELECT R.Product, SUM(R.Quantity) AS Received ONTO Receipts
+FROM Document.Receipt.Goods AS R
+GROUP BY R.Product;
+SELECT B.Product, B.QuantityBalance ONTO Stock
+FROM AccumulationRegister.Stock.Balance(&At) AS B;
+LINK Receipts LEFT JOIN Stock ON Receipts.Product = Stock.Product
+```
+
+Користувач групує й підбиває підсумки за `Receipts.Received` і `Stock.QuantityBalance`.
+Набори можуть підготувати оператори, які поміщають рядки в тимчасову таблицю через `INTO`.
+
 Результат — табличний документ. Його можна надрукувати та експортувати в Excel (`.xlsx`) і Word
 (`.docx`).
 

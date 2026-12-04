@@ -75,6 +75,22 @@ and leaves the rest to the user's settings:
 - parameters and filters;
 - variants the user saves for themselves.
 
+A composer can read several **data sets** at once. Its query is then a package: the selections
+are named with `ONTO` and related in a `LINK` section, and the settings stand over what the link
+produces. A field is named by its set:
+
+```sql
+SELECT R.Product, SUM(R.Quantity) AS Received ONTO Receipts
+FROM Document.Receipt.Goods AS R
+GROUP BY R.Product;
+SELECT B.Product, B.QuantityBalance ONTO Stock
+FROM AccumulationRegister.Stock.Balance(&At) AS B;
+LINK Receipts LEFT JOIN Stock ON Receipts.Product = Stock.Product
+```
+
+The user then groups and totals by `Receipts.Received` and `Stock.QuantityBalance`. Statements
+that fill a temporary table with `INTO` can prepare the sets.
+
 The result is a spreadsheet document. It prints, and exports to Excel (`.xlsx`) and Word
 (`.docx`).
 
