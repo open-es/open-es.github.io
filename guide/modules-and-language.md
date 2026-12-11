@@ -5,7 +5,7 @@ ref: modules-and-language
 title: Modules and the language
 description: Where code lives in an application, and what the language looks like.
 section: studio
-order: 8
+order: 9
 permalink: /guide/modules-and-language/
 ---
 

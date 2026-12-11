@@ -5,7 +5,7 @@ ref: pitfalls
 title: Типові проблеми
 description: Що йде не так під час запуску, роботи з базою чи збирання — і що робити.
 section: running
-order: 12
+order: 13
 permalink: /uk/guide/pitfalls/
 ---
 

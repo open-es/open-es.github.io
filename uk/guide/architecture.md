@@ -5,7 +5,7 @@ ref: architecture
 title: Як побудовано платформу
 description: "Як побудовано платформу: програми, бібліотеки, бази даних."
 section: running
-order: 11
+order: 12
 permalink: /uk/guide/architecture/
 ---
 

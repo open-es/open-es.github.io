@@ -5,7 +5,7 @@ ref: architecture
 title: Как устроена платформа
 description: "Как устроена платформа: программы, библиотеки, базы данных."
 section: running
-order: 11
+order: 12
 permalink: /ru/guide/architecture/
 ---
 

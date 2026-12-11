@@ -20,20 +20,21 @@ to make a first application, and how the parts fit together.
 2. [Installation](installation/): download a build and start it
 3. [Building from source](build-from-source/): build it yourself on Windows, Linux or macOS
 4. [First steps](first-steps/): a small stock application, from an empty base to a report
+5. [Building with an assistant](assistant/): connect Claude Code or Codex, and build by stating the task
 
 **Working in the studio**
 
-5. [The studio](studio/): the window, the menus, saving and running
-6. [The metadata tree](metadata-tree/): every kind of object an application is made of
-7. [Forms](forms/): what the user sees, and how it is bound to data
-8. [Modules and the language](modules-and-language/): where code lives and what it looks like
-9. [Queries and reports](queries-and-reports/): reading data back
+6. [The studio](studio/): the window, the menus, saving and running
+7. [The metadata tree](metadata-tree/): every kind of object an application is made of
+8. [Forms](forms/): what the user sees, and how it is bound to data
+9. [Modules and the language](modules-and-language/): where code lives and what it looks like
+10. [Queries and reports](queries-and-reports/): reading data back
 
 **Running it**
 
-10. [Application server](application-server/): serving bases without a window
-11. [How the platform is built](architecture/): programs, libraries, databases
-12. [Pitfalls](pitfalls/): what goes wrong, and what to do
+11. [Application server](application-server/): serving bases without a window
+12. [How the platform is built](architecture/): programs, libraries, databases
+13. [Pitfalls](pitfalls/): what goes wrong, and what to do
 
 ## Elsewhere
 
@@ -45,7 +46,6 @@ to make a first application, and how the parts fit together.
   building, architecture, how changes are made
 - [Design documents](https://github.com/open-enterprise-solutions/enterprise/blob/develop/docs/public/README.md):
   how a subsystem works, what it guarantees and where it stops
-- [Building an application with an assistant](https://github.com/open-enterprise-solutions/enterprise/blob/develop/docs/public/ai-quickstart.md)
 - [Release notes](https://github.com/open-enterprise-solutions/enterprise/tree/develop/docs/release-notes):
   what each release changed, and what has changed since
 - [Issues](https://github.com/open-enterprise-solutions/enterprise/issues): bugs and requests

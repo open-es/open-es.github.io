@@ -5,7 +5,7 @@ ref: application-server
 title: Сервер приложений
 description: "Обслуживание баз OpenES без окна: сервер приложений и его папка."
 section: running
-order: 10
+order: 11
 permalink: /ru/guide/application-server/
 ---
 

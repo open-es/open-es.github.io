@@ -5,7 +5,7 @@ ref: queries-and-reports
 title: Запити і звіти
 description: "Читання даних: мова запитів, LINQ і компонувальник звітів."
 section: studio
-order: 9
+order: 10
 permalink: /uk/guide/queries-and-reports/
 ---
 

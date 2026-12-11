@@ -96,5 +96,4 @@ or make it a **Report** and let the report composer group, total and print it. S
 
 - Set a breakpoint in `Posting` and use **Debug → Start debugging → Workspace (GUI)** to step through it.
 - Add a role under **Shared → Roles** to decide who may read and post receipts.
-- Let an assistant do the same steps:
-  [Building an application with an assistant](https://github.com/open-enterprise-solutions/enterprise/blob/develop/docs/public/ai-quickstart.md).
+- Let an assistant do the same steps: [Building with an assistant](../assistant/).

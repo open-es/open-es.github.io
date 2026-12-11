@@ -5,7 +5,7 @@ ref: studio
 title: The studio
 description: "The studio: the window, the menus, saving and running."
 section: studio
-order: 5
+order: 6
 permalink: /guide/studio/
 ---
 
@@ -75,5 +75,4 @@ The debugger works over TCP, so it can also attach to the web server.
 
 **Tools → Options… → Assistant access (MCP)** opens the assistant's port on your machine, so an
 assistant such as Claude Code can read and edit the application, update the database, run code and
-compose reports. Setup and the first request:
-[Building an application with an assistant](https://github.com/open-enterprise-solutions/enterprise/blob/develop/docs/public/ai-quickstart.md).
+compose reports. Setup and the first request: [Building with an assistant](../assistant/).

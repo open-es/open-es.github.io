@@ -5,7 +5,7 @@ ref: forms
 title: Forms
 description: What the user sees, and how a form is bound to data.
 section: studio
-order: 7
+order: 8
 permalink: /guide/forms/
 ---
 

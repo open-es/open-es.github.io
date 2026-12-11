@@ -5,7 +5,7 @@ ref: modules-and-language
 title: Модули и язык
 description: Где в приложении живёт код и как выглядит язык.
 section: studio
-order: 8
+order: 9
 permalink: /ru/guide/modules-and-language/
 ---
 

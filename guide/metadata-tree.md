@@ -5,7 +5,7 @@ ref: metadata-tree
 title: The metadata tree
 description: Every kind of object an OpenES application is made of.
 section: studio
-order: 6
+order: 7
 permalink: /guide/metadata-tree/
 ---
 

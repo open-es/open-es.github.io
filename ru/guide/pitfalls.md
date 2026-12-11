@@ -5,7 +5,7 @@ ref: pitfalls
 title: Подводные камни
 description: Что идёт не так при запуске, работе с базой или сборке — и что делать.
 section: running
-order: 12
+order: 13
 permalink: /ru/guide/pitfalls/
 ---
 

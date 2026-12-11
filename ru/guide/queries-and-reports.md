@@ -5,7 +5,7 @@ ref: queries-and-reports
 title: Запросы и отчёты
 description: "Чтение данных: язык запросов, LINQ и компоновщик отчётов."
 section: studio
-order: 9
+order: 10
 permalink: /ru/guide/queries-and-reports/
 ---
 

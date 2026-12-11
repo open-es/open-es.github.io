@@ -5,7 +5,7 @@ ref: queries-and-reports
 title: Queries and reports
 description: "Reading data back: the query language, LINQ and the report composer."
 section: studio
-order: 9
+order: 10
 permalink: /guide/queries-and-reports/
 ---
 

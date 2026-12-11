@@ -5,7 +5,7 @@ ref: studio
 title: Application Studio
 description: "Application Studio: вікно, меню, збереження і запуск."
 section: studio
-order: 5
+order: 6
 permalink: /uk/guide/studio/
 ---
 
@@ -75,5 +75,4 @@ Application Studio (`appstudio`, у лаунчері — **Studio (GUI)**) — �
 
 **Інструменти → Параметри… → Доступ асистента (MCP)** відкриває порт асистента на вашому комп'ютері, тож
 асистент, наприклад Claude Code, може читати й редагувати застосунок, оновлювати базу даних, виконувати код і
-формувати звіти. Налаштування і перший запит:
-[Створення застосунку з асистентом](https://github.com/open-enterprise-solutions/enterprise/blob/develop/docs/public/ai-quickstart.md).
+формувати звіти. Налаштування і перший запит: [Розробка з асистентом](../assistant/).

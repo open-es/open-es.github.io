@@ -5,7 +5,7 @@ ref: pitfalls
 title: Pitfalls
 description: What goes wrong when starting, working with a base or building — and what to do.
 section: running
-order: 12
+order: 13
 permalink: /guide/pitfalls/
 ---
 

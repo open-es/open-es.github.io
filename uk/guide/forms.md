@@ -5,7 +5,7 @@ ref: forms
 title: Форми
 description: Що бачить користувач і як форму прив'язано до даних.
 section: studio
-order: 7
+order: 8
 permalink: /uk/guide/forms/
 ---
 

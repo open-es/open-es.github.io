@@ -5,7 +5,7 @@ ref: application-server
 title: Application server
 description: "Serving OpenES bases without a window: the application server and its folder."
 section: running
-order: 10
+order: 11
 permalink: /guide/application-server/
 ---
 

@@ -5,7 +5,7 @@ ref: metadata-tree
 title: Дерево метаданных
 description: Все виды объектов, из которых состоит приложение OpenES.
 section: studio
-order: 6
+order: 7
 permalink: /ru/guide/metadata-tree/
 ---
 

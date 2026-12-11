@@ -5,7 +5,7 @@ ref: architecture
 title: How the platform is built
 description: "How the platform is built: programs, libraries, databases."
 section: running
-order: 11
+order: 12
 permalink: /guide/architecture/
 ---
 

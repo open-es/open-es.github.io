@@ -5,7 +5,7 @@ ref: forms
 title: Формы
 description: Что видит пользователь и как форма связана с данными.
 section: studio
-order: 7
+order: 8
 permalink: /ru/guide/forms/
 ---
 

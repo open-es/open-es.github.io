@@ -5,7 +5,7 @@ ref: modules-and-language
 title: Модулі та мова
 description: Де в застосунку живе код і який вигляд має мова.
 section: studio
-order: 8
+order: 9
 permalink: /uk/guide/modules-and-language/
 ---
 

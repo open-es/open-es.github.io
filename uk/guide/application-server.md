@@ -5,7 +5,7 @@ ref: application-server
 title: Сервер застосунків
 description: "Обслуговування баз OpenES без вікна: сервер застосунків і його папка."
 section: running
-order: 10
+order: 11
 permalink: /uk/guide/application-server/
 ---
 
