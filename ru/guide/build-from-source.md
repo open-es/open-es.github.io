@@ -10,7 +10,7 @@ permalink: /ru/guide/build-from-source/
 ---
 
 CMake собирает все платформы; его используют CI и ночные пакеты. На Windows есть также
-решение Visual Studio, `enterprise.sln`, для работы в IDE. Подробности, параметры и CI —
+решение Visual Studio, `enterprise.sln`, для работы в IDE. Подробности, параметры и CI описаны
 в [BUILD.md](https://github.com/open-enterprise-solutions/enterprise/blob/develop/docs/BUILD.md).
 
 ## Что нужно
@@ -34,9 +34,9 @@ git checkout develop
 git submodule update --init --recursive
 ```
 
-- **Работа идёт в `develop`**; ночная сборка собирается из этой ветки. `master` от неё отстаёт.
-- **`--recursive` обязателен**: у wxWidgets есть собственные подмодули.
-- **`docs/private` остаётся пустой**, если вы не состоите в организации. Сборке эта папка
+- Работа идёт в `develop`; ночная сборка собирается из этой ветки. `master` от неё отстаёт.
+- `--recursive` обязателен: у wxWidgets есть собственные подмодули.
+- `docs/private` остаётся пустой, если вы не состоите в организации. Сборке эта папка
   не нужна, и команда выше её пропускает.
 
 ## Сборка через CMake
@@ -50,10 +50,10 @@ cmake --build --preset linux-release
 ```
 
 - Программы попадают в `build/<preset>/bin/<Debug|Release>/`.
-- **Первая сборка компилирует ещё и wxWidgets**, поэтому занимает гораздо больше времени, чем последующие.
-- **Firebird включён во всех пресетах. PostgreSQL — нет**: добавьте `-DOES_USE_POSTGRESQL=ON`, как это
+- Первая сборка компилирует ещё и wxWidgets, поэтому занимает гораздо больше времени, чем последующие.
+- Firebird включён во всех пресетах. PostgreSQL не включён: добавьте `-DOES_USE_POSTGRESQL=ON`, как это
   делает ночная сборка.
-- **Windows: выполняйте команды в «x64 Native Tools Command Prompt for VS 2022»**, а не в
+- На Windows выполняйте команды в «x64 Native Tools Command Prompt for VS 2022», а не в
   обычном `cmd`. Пресеты берут компилятор из окружения, а обычная «Developer
   Command Prompt» нацелена на 32 бита.
 
@@ -62,13 +62,13 @@ cmake --build --preset linux-release
 
 ## Сборка в Visual Studio (Windows) {#build-with-visual-studio-windows}
 
-Решение **не** собирает wxWidgets. Оно подключает готовые DLL wxWidgets из
+Решение не собирает wxWidgets. Оно подключает готовые DLL wxWidgets из
 `src\3rdparty\wxWidgets\lib\vc_dll` (x86) или `lib\vc_x64_dll` (x64). Соберите их один раз из
 подмодуля: откройте `src\3rdparty\wxWidgets\build\msw\wx_vc17.sln` и соберите конфигурацию **DLL Debug**
 и/или **DLL Release** для той же платформы, которую будете использовать.
 
 Затем откройте `enterprise.sln`, выберите `Debug|x86`, `Debug|x64`, `Release|x86` или `Release|x64`
-и соберите. Из командной строки — через Developer Command Prompt:
+и соберите. Для сборки из командной строки используйте Developer Command Prompt:
 
 ```cmd
 msbuild enterprise.sln /p:Configuration=Debug /p:Platform=x86 /m

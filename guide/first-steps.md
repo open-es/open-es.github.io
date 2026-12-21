@@ -43,7 +43,7 @@ A *dimension* is what the balance is broken down by. A *resource* is what is sum
    Products*) and `Quantity` (*Number*).
 3. In the document's properties, set **List register record** to include `Stock`. These are the
    registers the document may write to.
-4. Open its **object module** (right-click the document → **Open object module**) and write
+4. Open its object module (right-click the document → **Open object module**) and write
    what posting does:
 
 ```c
@@ -59,8 +59,8 @@ procedure Posting(Cancel, PostingMode) {
 ```
 
 The handler's name, `Posting`, is fixed: the platform calls it when the document is posted and
-writes the records it collected. The editor completes names as you type (Ctrl+Space), so the
-exact spelling of each field is always one keystroke away.
+writes the records it collected. The editor completes names as you type (Ctrl+Space), so you
+do not need to remember the exact spelling of each field.
 
 ## 5. Update the database and run
 
@@ -69,7 +69,7 @@ exact spelling of each field is always one keystroke away.
 2. **Debug → Start without debugging → Workspace (GUI)** starts the workspace on the same base.
 3. In the workspace, add two or three products, then create a receipt, fill its table and post it.
 
-You did not draw a single form. The platform generated them from the metadata. To draw your
+The platform generated every form you used from the metadata. To draw your
 own, see [Forms](../forms/).
 
 ## 6. Read the balance
@@ -89,7 +89,7 @@ q.SetParameter("At", CurrentDate());
 var table = q.Execute().Unload();
 ```
 
-or make it a **Report** and let the report composer group, total and print it. See
+or make it a Report and let the report composer group, total and print it. See
 [Queries and reports](../queries-and-reports/).
 
 ## Where next

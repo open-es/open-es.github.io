@@ -11,10 +11,10 @@ permalink: /ru/guide/installation/
 
 ## Какая сборка
 
-- **Последний выпуск** — [`v2.0.0-preview.1`](https://github.com/open-enterprise-solutions/enterprise/releases/latest),
+- Последний выпуск — [`v2.0.0-preview.1`](https://github.com/open-enterprise-solutions/enterprise/releases/latest),
   для Windows, Linux и macOS. Берите его, чтобы попробовать платформу. Его пакеты называются
   `oes-2.0.0-preview.1-…`; шаги ниже те же, только с этим именем вместо `oes-nightly-…`.
-- **Ночная сборка**: собирается из `develop` каждую ночь, когда в нём что-то изменилось. Каждая новая сборка заменяет предыдущую
+- Ночную сборку собирают из `develop` каждую ночь, когда в нём что-то изменилось. Каждая новая сборка заменяет предыдущую
   по адресу [releases/tag/nightly](https://github.com/open-enterprise-solutions/enterprise/releases/tag/nightly).
   Берите её ради того, что вошло после выпуска.
 - Выпуски до `v1.3.0` — альфа (1.x): их программы не работают с сервером 2.0, а их
@@ -31,7 +31,7 @@ permalink: /ru/guide/installation/
 1. Скачайте `oes-nightly-windows-x64.zip` и распакуйте его.
 2. Запустите `launcher.exe` из папки `oes`.
 
-Программы не подписаны цифровой подписью. Если SmartScreen их останавливает, нажмите **Подробнее → Выполнить в любом случае**.
+Программы не подписаны цифровой подписью. Если SmartScreen их останавливает, нажмите **Подробнее**, затем **Выполнить в любом случае**.
 
 ## Linux x64
 
@@ -46,7 +46,7 @@ cd oes
 
 ## macOS 14+ на Apple Silicon
 
-1. Откройте `oes-nightly-macos-arm64.dmg` и перетащите **всю папку `OES`** в «Программы».
+1. Откройте `oes-nightly-macos-arm64.dmg` и перетащите всю папку `OES` в «Программы».
    Приложения запускают друг друга, поэтому должны оставаться вместе.
 2. Выполните один раз в Терминале:
    ```bash
@@ -79,7 +79,7 @@ cd oes
 | Параметр | Значение |
 |---|---|
 | `--file=<folder>` | Файловая база: папка, в которой она лежит |
-| `--address=oes://<host>[:port]/<base>` | База, которую обслуживает сервер приложений (`oess://` — через TLS) |
+| `--address=oes://<host>[:port]/<base>` | База, которую обслуживает сервер приложений (через TLS: `oess://`) |
 | `--address=https://<host>[:port]/<base>/` | База, которую публикует веб-сервер, по её адресу, как его показывает браузер |
 | `--trusted=<file.pem>` | Для `oess://`: удостоверяющие центры, которым доверять вместо системного хранилища |
 | `--server=<host>` `--dbport=<port>` `--db=<name>` | База PostgreSQL |
@@ -87,7 +87,7 @@ cd oes
 | `--ibuser=<name>` `--ibpwd=<secret>` | Пользователь самой базы |
 | `--locale=en\|ru\|uk` | Язык интерфейса |
 
-`appworkspace --debug` позволяет отладчику Application Studio подключиться к работающему Application Workspace.
+К Application Workspace, запущенному как `appworkspace --debug`, может подключиться отладчик Application Studio.
 
 ```bash
 appworkspace --file=C:\bases\trade --ibuser=Admin --locale=en

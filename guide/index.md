@@ -14,7 +14,7 @@ to make a first application, and how the parts fit together.
 
 ## Contents
 
-**Getting started**
+### Getting started
 
 1. [Introduction](introduction/): what OpenES is, and the words used throughout
 2. [Installation](installation/): download a build and start it
@@ -22,7 +22,7 @@ to make a first application, and how the parts fit together.
 4. [First steps](first-steps/): a small stock application, from an empty base to a report
 5. [Building with an assistant](assistant/): connect Claude Code or Codex, and build by stating the task
 
-**Working in the studio**
+### Working in the studio
 
 6. [The studio](studio/): the window, the menus, saving and running
 7. [The metadata tree](metadata-tree/): every kind of object an application is made of
@@ -30,7 +30,7 @@ to make a first application, and how the parts fit together.
 9. [Modules and the language](modules-and-language/): where code lives and what it looks like
 10. [Queries and reports](queries-and-reports/): reading data back
 
-**Running it**
+### Running it
 
 11. [Application server](application-server/): serving bases without a window
 12. [How the platform is built](architecture/): programs, libraries, databases

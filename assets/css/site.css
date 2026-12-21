@@ -370,18 +370,7 @@ a:hover { text-decoration-thickness: 2px; }
 .toc .n { color: var(--ink-2); font-variant-numeric: tabular-nums; }
 .toc a:hover { color: var(--link); text-decoration: underline; }
 .toc a[aria-current] { border-left-color: var(--red); font-weight: 600; }
-.toc a[aria-current] .n {
-  display: inline-grid;
-  place-items: center;
-  justify-self: start;
-  width: 1.3rem;
-  height: 1.3rem;
-  margin-left: -.15rem;
-  border-radius: 50%;
-  background: var(--ink);
-  color: var(--paper);
-  font-size: .8125rem;
-}
+.toc a[aria-current] .n { color: var(--ink); }
 
 .doc { max-width: 44rem; }
 .doc h1 { font: 600 clamp(2rem, 3.6vw, 2.6rem)/1.1 var(--serif); letter-spacing: -.012em; margin: 0 0 1.5rem; }

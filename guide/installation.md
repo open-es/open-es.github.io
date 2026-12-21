@@ -11,10 +11,10 @@ permalink: /guide/installation/
 
 ## Which build
 
-- **The latest release** — [`v2.0.0-preview.1`](https://github.com/open-enterprise-solutions/enterprise/releases/latest),
+- The latest release is [`v2.0.0-preview.1`](https://github.com/open-enterprise-solutions/enterprise/releases/latest),
   for Windows, Linux and macOS. Take this one to try the platform. Its packages are named
   `oes-2.0.0-preview.1-…`; the steps below are the same, with that name in place of `oes-nightly-…`.
-- **Nightly**: built from `develop` every night that it changed. Each new build replaces the previous
+- The nightly is built from `develop` every night that it changed. Each new build replaces the previous
   one at [releases/tag/nightly](https://github.com/open-enterprise-solutions/enterprise/releases/tag/nightly).
   Take it for what landed since the release.
 - Releases up to `v1.3.0` are the alpha (1.x): their programs do not talk to a 2.0 server, and their
@@ -31,7 +31,7 @@ PostgreSQL client and the interface translations. Nothing else has to be install
 1. Download `oes-nightly-windows-x64.zip` and unpack it.
 2. Run `launcher.exe` from the `oes` folder.
 
-The programs are not code-signed. If SmartScreen stops them, click **More info → Run anyway**.
+The programs are not code-signed. If SmartScreen stops them, click **More info**, then **Run anyway**.
 
 ## Linux x64
 
@@ -46,7 +46,7 @@ cd oes
 
 ## macOS 14+ on Apple Silicon
 
-1. Open `oes-nightly-macos-arm64.dmg` and drag the **whole `OES` folder** to Applications. The
+1. Open `oes-nightly-macos-arm64.dmg` and drag the whole `OES` folder to Applications. The
    applications start each other, so they have to stay together.
 2. Run this once in Terminal:
    ```bash

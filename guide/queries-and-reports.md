@@ -11,7 +11,7 @@ permalink: /guide/queries-and-reports/
 
 ## The query language
 
-A query reads the business objects by their names, not by table names:
+A query reads the business objects by their own names; table names do not appear in it:
 
 ```sql
 SELECT T.Product, T.Product.Unit, T.Quantity
@@ -22,7 +22,7 @@ WHERE T.Quantity > &Min
 A reference reads through to the object it points at (`T.Product.Unit`), and `JOIN` works as
 in SQL (`LEFT JOIN Catalog.Products AS P ON P.Ref = T.Product`).
 
-Registers also have **virtual tables** that compute what is usually asked of them:
+Registers also have virtual tables that compute what is usually asked of them:
 
 | Register | Virtual tables |
 |---|---|
@@ -53,7 +53,7 @@ q.SetParameter("At", CurrentDate());
 var table = q.Execute().Unload();   // a value table
 ```
 
-`Execute().Select()` walks the rows one by one instead of loading them all.
+`Execute().Select()` walks the rows one by one without loading them all.
 
 ## LINQ
 
@@ -67,7 +67,7 @@ var recent = from d in Data.Documents.Receipt
 
 ## Reports
 
-A **Report** object holds one or more **composers**. A composer says what to read (a query)
+A Report object holds one or more composers. A composer says what to read (a query)
 and leaves the rest to the user's settings:
 
 - groupings, totals, cross tables;
@@ -75,7 +75,7 @@ and leaves the rest to the user's settings:
 - parameters and filters;
 - variants the user saves for themselves.
 
-A composer can read several **data sets** at once. Its query is then a package: the selections
+A composer can read several data sets at once. Its query is then a package: the selections
 are named with `ONTO` and related in a `LINK` section, and the settings stand over what the link
 produces. A field is named by its set:
 
@@ -96,5 +96,5 @@ The result is a spreadsheet document. It prints, and exports to Excel (`.xlsx`) 
 
 ## Templates and print forms
 
-A **template** is a spreadsheet layout with named areas. Code fills the areas and assembles a
+A template is a spreadsheet layout with named areas. Code fills the areas and assembles a
 printable document: an invoice, a waybill, a payslip. The studio's template editor draws them.

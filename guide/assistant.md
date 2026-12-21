@@ -24,9 +24,9 @@ Give the assistant a base of its own: it changes whatever base the studio has op
 
 ## 2. Open the studio to the assistant
 
-1. **Tools → Options… → Assistant access (MCP)**.
+1. Open **Tools → Options… → Assistant access (MCP)**.
 2. Tick **Let an assistant reach this session** and press **Start now**.
-3. Under **Give this to your assistant**: the address (`http://127.0.0.1:7374/`) and the key, as a configuration
+3. Under **Give this to your assistant** are the address (`http://127.0.0.1:7374/`) and the key, as a configuration
    block for any MCP client (**Copy the configuration**) and as a command for Claude Code (**Copy the command**).
 
 The port opens on your own machine and listens nowhere else. The key is made once and kept, so a connected
@@ -37,7 +37,7 @@ assistant and to no one else.
 
 Either one will do. Each needs an account with its maker; the plans are on its page.
 
-**Claude Code** ([installation](https://code.claude.com/docs/en/setup)):
+Claude Code ([installation](https://code.claude.com/docs/en/setup)):
 
 ```
 # Windows, in PowerShell
@@ -50,7 +50,7 @@ curl -fsSL https://claude.ai/install.sh | bash
 Make a working folder and open a terminal in it. Paste the line from **Copy the command** and run it, then start
 `claude` in the same folder: the command adds the server for that folder. `/mcp` lists `oes` as connected.
 
-**Codex** ([installation](https://developers.openai.com/codex)) keeps its servers in `~/.codex/config.toml`
+Codex ([installation](https://developers.openai.com/codex)) keeps its servers in `~/.codex/config.toml`
 (on Windows `%USERPROFILE%\.codex\config.toml`; create the file if there is none). Add the address and the key
 from the studio:
 
@@ -65,8 +65,8 @@ Any other MCP client takes the block from **Copy the configuration**.
 ## 4. The first request
 
 The assistant's first call introduces it in the studio: who it is, what it sees and what it means to do. Until
-it has done that, the studio refuses it everything else. The conversation is in
-**Administration → Assistant window**.
+it has done that, the studio refuses it everything else. To see the conversation,
+open **Administration → Assistant window**.
 
 Say what the business keeps and what it wants to see, in plain words:
 
@@ -84,8 +84,6 @@ what each document changes, what must be refused, and which report shows that it
 | Too vague | Precise |
 |---|---|
 | Make stock accounting. | Products and warehouses as catalogs. A Receipt (date, warehouse, lines of product, quantity and price) adds the quantity and the amount to a stock balance by warehouse and product. A Transfer moves a quantity between warehouses and refuses to take more than the balance. A report shows the balance by warehouse and product on a date. Apply it, post two receipts and a transfer, and show the report. |
-
-The more precise the request, the less there is to correct afterwards.
 
 ## 6. Check and correct
 

@@ -10,7 +10,7 @@ permalink: /uk/guide/build-from-source/
 ---
 
 CMake збирає всі платформи; його використовують CI і нічні пакети. На Windows є також
-рішення Visual Studio, `enterprise.sln`, для роботи в IDE. Подробиці, параметри та CI —
+рішення Visual Studio, `enterprise.sln`, для роботи в IDE. Подробиці, параметри та CI описано
 у [BUILD.md](https://github.com/open-enterprise-solutions/enterprise/blob/develop/docs/BUILD.md).
 
 ## Що потрібно
@@ -34,9 +34,9 @@ git checkout develop
 git submodule update --init --recursive
 ```
 
-- **Робота ведеться в `develop`**; з нього збирається нічна збірка. `master` відстає від нього.
-- **`--recursive` обов'язковий**: wxWidgets має власні підмодулі.
-- **`docs/private` лишається порожнім**, якщо ви не учасник організації. Збиранню він
+- Робота ведеться в `develop`; з нього збирається нічна збірка. `master` відстає від нього.
+- `--recursive` обов'язковий: wxWidgets має власні підмодулі.
+- `docs/private` лишається порожнім, якщо ви не учасник організації. Збиранню він
   не потрібен, і команда вище його пропускає.
 
 ## Збирання за допомогою CMake
@@ -50,10 +50,10 @@ cmake --build --preset linux-release
 ```
 
 - Програми потрапляють у `build/<preset>/bin/<Debug|Release>/`.
-- **Перше збирання компілює ще й wxWidgets**, тому триває значно довше за наступні.
-- **Firebird увімкнено в кожному пресеті. PostgreSQL — ні**: додайте `-DOES_USE_POSTGRESQL=ON`, як це
+- Перше збирання компілює ще й wxWidgets, тому триває значно довше за наступні.
+- Firebird увімкнено в кожному пресеті. PostgreSQL не ввімкнено: додайте `-DOES_USE_POSTGRESQL=ON`, як це
   робить нічна збірка.
-- **Windows: виконуйте команди з «x64 Native Tools Command Prompt for VS 2022»**, а не зі
+- На Windows виконуйте команди з «x64 Native Tools Command Prompt for VS 2022», а не зі
   звичайного `cmd`. Пресети беруть компілятор із середовища, а звичайний «Developer
   Command Prompt» збирає під 32 біти.
 
@@ -62,7 +62,7 @@ cmake --build --preset linux-release
 
 ## Збирання у Visual Studio (Windows) {#build-with-visual-studio-windows}
 
-Рішення **не** збирає wxWidgets. Воно підключає готові DLL wxWidgets із
+Рішення не збирає wxWidgets. Воно підключає готові DLL wxWidgets із
 `src\3rdparty\wxWidgets\lib\vc_dll` (x86) або `lib\vc_x64_dll` (x64). Зберіть їх один раз із
 підмодуля: відкрийте `src\3rdparty\wxWidgets\build\msw\wx_vc17.sln` і зберіть конфігурацію **DLL Debug**
 та/або **DLL Release** для тієї самої платформи, яку використовуватимете.

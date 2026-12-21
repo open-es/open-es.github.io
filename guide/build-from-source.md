@@ -34,9 +34,9 @@ git checkout develop
 git submodule update --init --recursive
 ```
 
-- **`develop` is where work happens**; the nightly is built from it. `master` lags behind it.
-- **`--recursive` is required**: wxWidgets has submodules of its own.
-- **`docs/private` stays empty** unless you are a member of the organisation. The build does
+- `develop` is where work happens; the nightly is built from it. `master` lags behind it.
+- `--recursive` is required: wxWidgets has submodules of its own.
+- `docs/private` stays empty unless you are a member of the organisation. The build does
   not need it, and the command above skips it.
 
 ## Build with CMake
@@ -50,10 +50,10 @@ cmake --build --preset linux-release
 ```
 
 - The programs land in `build/<preset>/bin/<Debug|Release>/`.
-- **The first build also compiles wxWidgets**, so it takes much longer than later ones.
-- **Firebird is on in every preset. PostgreSQL is not**: add `-DOES_USE_POSTGRESQL=ON`, as the
+- The first build also compiles wxWidgets, so it takes much longer than later ones.
+- Firebird is on in every preset. PostgreSQL is not: add `-DOES_USE_POSTGRESQL=ON`, as the
   nightly does.
-- **Windows: run the commands from "x64 Native Tools Command Prompt for VS 2022"**, not a
+- On Windows, run the commands from "x64 Native Tools Command Prompt for VS 2022", not a
   plain `cmd`. The presets take the compiler from the environment, and the plain "Developer
   Command Prompt" targets 32-bit.
 
@@ -62,7 +62,7 @@ Visual Studio solution has none.
 
 ## Build with Visual Studio (Windows)
 
-The solution does **not** build wxWidgets. It links prebuilt wxWidgets DLLs from
+The solution does not build wxWidgets. It links prebuilt wxWidgets DLLs from
 `src\3rdparty\wxWidgets\lib\vc_dll` (x86) or `lib\vc_x64_dll` (x64). Build those once from the
 submodule: open `src\3rdparty\wxWidgets\build\msw\wx_vc17.sln` and build the **DLL Debug**
 and/or **DLL Release** configuration for the same platform you will use.

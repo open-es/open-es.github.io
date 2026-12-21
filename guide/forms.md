@@ -14,7 +14,7 @@ with its settings. The same form runs in the desktop application and in the brow
 
 ## Generated or drawn
 
-An object with no form of its own gets a **generated** one: the platform builds it from the
+An object with no form of its own gets a generated one: the platform builds it from the
 object's attributes and tables. That is enough to start, and it keeps up with the metadata.
 
 To control the layout, add a form under the object's **Forms**, then set it as the default in
@@ -22,20 +22,18 @@ the object's properties: default object form, list form, choice form.
 
 ## The form editor
 
-Opening a form shows two tabs:
-
-- **Designer**: the layout.
-- **Code**: the form's module, its event handlers and procedures.
+Opening a form shows two tabs: **Designer** with the layout, and **Code** with the form's module,
+its event handlers and procedures.
 
 Beside the layout:
 
 | Panel | What it holds |
 |---|---|
-| **Attributes** | The data the form works on. The **main** attribute is the object the form was opened for; add more for anything else the form keeps |
-| **Commands** | Actions the form offers: buttons, menu items |
-| **Tree elements** | The controls on the form, as a tree, in the order they are laid out |
+| Attributes | The data the form works on. The main attribute is the object the form was opened for; add more for anything else the form keeps |
+| Commands | Actions the form offers: buttons, menu items |
+| Tree elements | The controls on the form, as a tree, in the order they are laid out |
 
-**Drag an attribute onto the form** and a control bound to it appears: a text box for a
+Drag an attribute onto the form and a control bound to it appears: a text box for a
 string, a check box for a boolean, a table for a tabular section. Changing the field changes
 the data, and the reverse.
 
@@ -47,7 +45,7 @@ static box). Each control's properties include its events.
 
 ## Layout
 
-Controls are placed by **sizers**, not by coordinates. A form therefore resizes, changes
+Controls are placed by sizers and have no fixed coordinates. A form therefore resizes, changes
 language and font size, and moves to the browser without being redrawn.
 
 ## Code on a form
