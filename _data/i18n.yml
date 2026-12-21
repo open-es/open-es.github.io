@@ -21,7 +21,7 @@ en:
   issues: Issues
   telegram: Telegram channel
   not_found: This page does not exist.
-  not_found_hint: The guide and the home page are below.
+  not_found_hint: Here are the home page and the guide in each language.
 ru:
   name: Русский
   short: Рус
@@ -44,7 +44,7 @@ ru:
   issues: Вопросы и ошибки
   telegram: Канал в Telegram
   not_found: Такой страницы нет.
-  not_found_hint: Руководство и главная страница — ниже.
+  not_found_hint: Вот главная страница и руководство на каждом языке.
 uk:
   name: Українська
   short: Укр
@@ -67,4 +67,4 @@ uk:
   issues: Питання та помилки
   telegram: Канал у Telegram
   not_found: Такої сторінки немає.
-  not_found_hint: Посібник і головна сторінка — нижче.
+  not_found_hint: Ось головна сторінка й посібник кожною мовою.

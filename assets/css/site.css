@@ -14,7 +14,6 @@
   --link: #111111;
   --accent: #111111;                  /* the main button */
   --on-accent: #ffffff;
-  --ok: #2d7550;                      /* a step the assistant has done */
   --tint: #f1f1f1;
   --tok-kw: #8a2a20;
   --tok-str: #2d7550;
@@ -46,7 +45,6 @@
     --link: #ededed;
     --accent: #ededed;
     --on-accent: #111111;
-    --ok: #8fd0a8;
     --tint: #222222;
     --tok-kw: #f0a39a;
     --tok-str: #8fd0a8;
@@ -177,60 +175,35 @@ a:hover { text-decoration-thickness: 2px; }
   font-size: .9375rem;
   line-height: 1.5;
 }
-.talk-done { list-style: none; margin: 0; padding: 0; font-size: .9375rem; line-height: 1.5; }
-.talk-done li { position: relative; padding-left: 1.5rem; }
+/* what the assistant did, in the order it did it */
+.talk-done { margin: 0; padding-left: 1.35rem; font-size: .9375rem; line-height: 1.5; }
 .talk-done li + li { margin-top: .2rem; }
-.talk-done li::before { content: "✓"; position: absolute; left: 0; color: var(--ok); font-weight: 600; }
+.talk-done li::marker { color: var(--ink-2); font-variant-numeric: tabular-nums; }
 .talk .ledger { margin-top: 1rem; font-size: .9375rem; }
 .talk .ledger caption { text-align: left; font-weight: 600; padding-bottom: .3rem; }
 .talk figcaption { margin-top: .65rem; font-size: .875rem; color: var(--ink-2); }
 
-/* ---- home: what it gives each who reads it — the owner, the accountant, the economist, the implementer ---- */
+/* ---- home: rows — who it is for, what is inside: the name in the account column of a ledger, the text beside it ---- */
 
-.gains { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
-.gain {
-  padding: 1.1rem 1.35rem 1.25rem;
-  background: var(--sheet);
-  border: 1px solid var(--rule);
-  border-top: 3px solid var(--accent);
-  box-shadow: var(--shadow);
+.rows { margin: 0; max-width: 60rem; }
+.rows > div {
+  display: grid;
+  grid-template-columns: 14rem minmax(0, 44rem);
+  gap: .3rem 2rem;
+  padding: 1rem 0 1.15rem;
+  border-top: 1px solid var(--rule);
 }
-.gain h3 { font: 600 1.25rem/1.3 var(--serif); margin: 0 0 .5rem; }
-.gain ul { margin: 0; padding-left: 1.1rem; line-height: 1.55; }
-.gain li + li { margin-top: .4rem; }
-/* three in a row: what a decision gives, said for everyone, and under a rule how it is done, for engineers */
-.gains.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.gains.three .gain { display: flex; flex-direction: column; }
-.gains.three .eng { margin-top: auto; }
-.gain p { margin: 0 0 .9rem; line-height: 1.55; }
-.gain .eng, .path .eng { margin: 0; padding-top: .7rem; border-top: 1px solid var(--rule); font-size: .875rem; line-height: 1.5; color: var(--ink-2); }
-.gain .eng b, .path .eng b { color: var(--ink); }
-.path .eng code { font: 400 .9em/1 var(--mono); }
-/* the margin's red double rule beside the sentence that answers "what if it does something wrong" */
-.assure { max-width: 46rem; margin: 1.75rem 0 0; padding-left: 1rem; border-left: 3px double var(--red); }
-@media (max-width: 52em) { .gains, .gains.three { grid-template-columns: minmax(0, 1fr); } }
-
-/* ---- home: the way up — alone, together, a server, a cluster; the same application on every step ---- */
-
-.path { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
-.path > li {
-  display: flex;
-  flex-direction: column;
-  padding: 1.1rem 1.25rem 1.25rem;
-  background: var(--sheet);
-  border: 1px solid var(--rule);
-  box-shadow: var(--shadow);
-}
-.path h3 { display: flex; align-items: center; gap: .55rem; font: 600 1.1875rem/1.3 var(--serif); margin: 0 0 .6rem; }
-.path p { margin: 0 0 .9rem; line-height: 1.55; }
-.path .eng { margin-top: auto; }
-.path .step { flex: none; }
-@media (max-width: 68em) { .path { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 44em) { .path { grid-template-columns: minmax(0, 1fr); } }
+.rows > div:last-child { border-bottom: 1px solid var(--rule); }
+.rows dt { font: 600 1.1875rem/1.45 var(--serif); }
+.rows dd { margin: 0; line-height: 1.6; }
+.rows.small > div { padding: .7rem 0 .8rem; }
+.rows.small dt { font: 600 1rem/1.6 var(--sans); }
+.rows.small dd { color: var(--ink-2); }
+@media (max-width: 44em) { .rows > div { grid-template-columns: minmax(0, 1fr); } }
 
 /* ---- home: the sheet ---- */
 
-.sheet { margin: 0; }
+.sheet { margin: 1.75rem 0 0; }
 .sheet-paper {
   position: relative;
   display: grid;
@@ -273,18 +246,6 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .sheet-col:first-child .sheet-head,
 .sheet-col:first-child .sheet-body { padding-left: 2.25rem; }
-/* a step's number on a disc of ink */
-.sheet-head .step,
-.path .step {
-  display: inline-grid;
-  place-items: center;
-  width: 1.5rem;
-  height: 1.5rem;
-  border-radius: 50%;
-  background: var(--ink);
-  color: var(--paper);
-  font: 600 .875rem/1 var(--sans);
-}
 .sheet-body { padding: 0 1.25rem; font-size: .9375rem; line-height: var(--step); }
 .sheet pre {
   margin: 0;
@@ -347,10 +308,14 @@ a:hover { text-decoration-thickness: 2px; }
 .section > h2 {
   font: 600 clamp(1.6rem, 2.6vw, 2.1rem)/1.15 var(--serif);
   letter-spacing: -.01em;
-  margin: 0 0 1.5rem;
+  margin: 0 0 1.25rem;
 }
-.section-lead { max-width: 46rem; margin: -.5rem 0 1.75rem; }
-.section > .sub { font: 600 1.375rem/1.25 var(--serif); margin: 3rem 0 1rem; }
+/* the text of a section: a column of plain paragraphs */
+.section > p:not([class]) { max-width: 44rem; margin: 0 0 1rem; }
+.section > :is(.rows, .sheet) + p:not([class]) { margin-top: 1.5rem; }
+.section.footnote > p:not([class]) { margin: 0; max-width: 46rem; }
+.section > .sub { font: 600 1.375rem/1.25 var(--serif); margin: 2.75rem 0 1rem; }
+.section > p code { font: 400 .9em/1 var(--mono); }
 .shots-title { font: 600 1.125rem/1.35 var(--sans); margin: 2.5rem 0 1rem; }
 .section > h2 + .shots-title { margin-top: 0; }
 .shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem 1.5rem; }
@@ -377,15 +342,6 @@ a:hover { text-decoration-thickness: 2px; }
 .page-lead { max-width: 42rem; margin: 0 0 2.25rem; color: var(--ink-2); }
 .gallery > h2.shots-title { font: 600 1.6rem/1.2 var(--serif); margin: 3.25rem 0 1.25rem; scroll-margin-top: 1rem; }
 .gallery > .page-lead + h2.shots-title { margin-top: 0; }
-
-.inside { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 2rem; margin: 0; }
-.inside > div { padding: .9rem 0 1.4rem; border-top: 1px solid var(--rule); }
-.inside dt { font-weight: 600; margin: 0 0 .3rem; }
-.inside dd { margin: 0; color: var(--ink-2); font-size: .96875rem; line-height: 1.55; }
-@media (max-width: 60em) { .inside { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 38em) { .inside { grid-template-columns: minmax(0, 1fr); } }
-
-.licence p { max-width: 42rem; margin: 0 0 1rem; }
 
 /* ---- the guide ---- */
 

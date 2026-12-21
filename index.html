@@ -3,22 +3,24 @@ layout: default
 ref: home
 lang: en
 title: C++ platform for accounting and business applications
-description: OpenES is a source-available C++20 platform for business applications — stock, accounting, payroll, sales. Metadata, a built-in language, queries and a report composer; a studio, a workspace, a browser client, an application server and a built-in MCP server for AI assistants.
+description: "OpenES is a source-available C++20 platform for business applications: stock, accounting, payroll and sales. Metadata, a built-in language, queries and a report composer; a studio, a workspace, a browser client, an application server and a built-in MCP server for AI assistants."
 permalink: /
 body_class: home
 ---
 <section class="hero">
   <div class="hero-text">
-    <h1>Know the books? Change the system yourself.</h1>
-    <p class="lead">OpenES is a platform for business applications<a class="fn-ref" href="#fn-erp" aria-label="Note">*</a> — stock, accounting, payroll, sales.
-      An AI assistant connects to it directly: tell it in plain words what to keep and what to see, and it builds the
-      catalogs, the documents, the postings and the reports. No specification for a programmer, and no waiting in their queue.</p>
-    <p class="more">You check the result the way you always have: a posted document, a trial balance, a printed form.</p>
+    <h1>Accounting software you can change yourself</h1>
+    <p class="lead">OpenES is a platform for business applications<a class="fn-ref" href="#fn-erp" aria-label="Note">*</a>:
+      people keep stock, accounting, payroll and sales on it. An AI assistant connects to its studio. Tell it in plain
+      words what you need to keep track of and which reports you want, and it creates the catalogs, documents, postings
+      and reports. Nobody has to write a specification for a programmer and then wait for their turn.</p>
+    <p class="more">You check the result the usual way: post a document, look at the trial balance or a printed
+      form.</p>
     <div class="actions">
       <a class="btn btn-main" href="{{ site.demo_url }}">Open the demo</a>
       <a class="btn" href="{{ site.releases_url }}">Download</a>
-      <a class="btn" href="{{ '/guide/first-steps/' | relative_url }}">First steps</a>
-      <p class="note">The demo opens in a browser, nothing to install. The platform runs on Windows, Linux and macOS.</p>
+      <p class="note">The demo runs in a browser, so there is nothing to install. The platform itself runs on Windows,
+        Linux and macOS. <a href="{{ '/guide/first-steps/' | relative_url }}">First steps</a> shows where to begin.</p>
     </div>
   </div>
 
@@ -27,13 +29,13 @@ body_class: home
       <p class="talk-head">The assistant in the studio</p>
       <p class="talk-ask">Build an application for a small service company: clients, services with a price, an order
         that lists services, and sales by client and service. Apply it, post three orders, and show sales by month.</p>
-      <ul class="talk-done">
-        <li>Catalogs Clients and Services, with a price</li>
-        <li>Document Order, listing services</li>
-        <li>Register Sales: client and service, amount</li>
-        <li>Listed what changes in the database, and applied it</li>
+      <ol class="talk-done">
+        <li>Created the catalogs Clients and Services, with a price on each service</li>
+        <li>Made a document, Order, that lists services</li>
+        <li>Added a register, Sales: client, service, amount</li>
+        <li>Showed what would change in the database, then applied it</li>
         <li>Posted three orders</li>
-      </ul>
+      </ol>
       <table class="ledger">
         <caption>Sales by month</caption>
         <thead><tr><th>Month</th><th class="num">Amount</th></tr></thead>
@@ -45,79 +47,74 @@ body_class: home
         <tfoot><tr><td>Total</td><td class="num">63,450</td></tr></tfoot>
       </table>
     </div>
-    <figcaption>The first request from
-      <a href="{{ '/guide/assistant/' | relative_url }}">Building with an assistant</a>; the amounts are made up.</figcaption>
+    <figcaption>This is the first request in
+      <a href="{{ '/guide/assistant/' | relative_url }}">Building with an assistant</a>. The amounts are made up.</figcaption>
   </figure>
 </section>
 
 <section class="section">
-  <h2>What it gives each of you</h2>
-  <div class="gains">
-    <div class="gain">
-      <h3>For the owner</h3>
-      <ul>
-        <li>The whole company in one base: stock, settlements, accounting, payroll — and several companies side by side.</li>
-        <li>The books change as the business does, without a queue for a programmer.</li>
-        <li>The database is on your own server, or right on your own computer; look at it from a browser, on a phone too.</li>
-      </ul>
+  <h2>Who it is for</h2>
+  <dl class="rows">
+    <div>
+      <dt>Owners</dt>
+      <dd>The whole company is in one base: stock, settlements, accounting and payroll, and several companies side by
+        side if you have more than one. The books can change when the business does, without waiting for a programmer.
+        Keep the base on your own server or just on your own computer, and look at it from a browser, on a phone
+        too.</dd>
     </div>
-    <div class="gain">
-      <h3>For the accountant</h3>
-      <ul>
-        <li>Double entry over a chart of accounts with account dimensions; Anglo-Saxon and continental books agree to the cent.</li>
-        <li>Trial balance, general ledger, drill-down to the entry.</li>
-        <li>Payroll: salary, bonus, sick leave, income tax, recalculation of past periods and the payroll sheet.</li>
-        <li>In the workspace the assistant opens a report, finds a document or corrects a value — within your rights.</li>
-      </ul>
+    <div>
+      <dt>Accountants</dt>
+      <dd>Double entry over a chart of accounts with account dimensions. One base can keep an Anglo-Saxon and a
+        continental chart, and the two agree to the cent. There is a trial balance, a general ledger and drill-down to
+        the entry. Payroll covers salary, bonus, sick leave and income tax, recalculates past periods and produces the
+        payroll sheet. The workspace has the assistant too: it opens a report, finds a document or corrects a value,
+        and only within your rights.</dd>
     </div>
-    <div class="gain">
-      <h3>For the economist and finance</h3>
-      <ul>
-        <li>Balances and turnovers at any date, FIFO lots and cost; documents repost from the point they need to.</li>
-        <li>Prices and exchange rates at any date.</li>
-        <li>Reports are put together with the mouse: groupings, totals, cross tables, your own saved variants.</li>
-        <li>Export to Excel, Word and PDF, sending by mail.</li>
-      </ul>
+    <div>
+      <dt>Economists and finance</dt>
+      <dd>Balances and turnovers at any date, FIFO lots and cost. Documents can be reposted from the point where
+        something changed. Prices and exchange rates are kept by date. Reports are set up with the mouse (groupings,
+        totals, cross tables), and you can save your own variants. Export to Excel, Word and PDF, or send by mail.</dd>
     </div>
-    <div class="gain">
-      <h3>For implementers</h3>
-      <ul>
-        <li>A consultant tells the assistant what used to go into a specification for a programmer.</li>
-        <li>A solution is built faster, with less work and fewer mistakes — and at a fixed price, the difference is yours.</li>
-        <li>The mechanisms combine in one base: one goods receipt posts to stock, to lots and to each chart of accounts.</li>
-        <li>HTTP services for exchange with a website and other systems; scheduled and background jobs.</li>
-      </ul>
+    <div>
+      <dt>Implementers</dt>
+      <dd>What a consultant used to write into a specification for a programmer, they now tell the assistant. The
+        solution gets built faster and with fewer mistakes, and on a fixed-price job the difference stays with you. The
+        mechanisms work together in one base: one goods receipt posts to stock, to lots and to each chart of accounts.
+        HTTP services handle exchange with a website and other systems, and scheduled and background jobs run on their
+        own.</dd>
     </div>
-  </div>
-  <p class="assure">The assistant works in plain sight: the studio shows each step it takes, it describes a change to
-    the database in the books' own words — “the document Order got an attribute” — and every call stays in the journal.</p>
+  </dl>
+  <p>Everything the assistant does shows up in the studio step by step. It describes changes to the database in
+    bookkeeping terms, for example "the document Order got an attribute", and every call it makes is written to the
+    journal.</p>
 </section>
 
 <section class="section">
-  <h2>From one spreadsheet to the whole company</h2>
-  <p class="section-lead">OpenES goes where Excel is today: a stock sheet, a reconciliation, a bonus calculation become a
-    catalog, a document and a register; an Excel table loads in, and reports export back to .xlsx. Then stock, accounting
-    and payroll join them, and the small bookkeeping grows into a system the size of the whole
-    company<a class="fn-ref" href="#fn-erp" aria-label="Note">*</a>, on the same platform.</p>
-  <p class="assure">And it holds a lot of data: in a load run the base grew to a million register entries with four
-    clients writing at once, and the trial balance agreed with the entries without a single difference.</p>
+  <h2>You can start with one spreadsheet</h2>
+  <p>OpenES can take over a job Excel is doing now: a stock sheet, a reconciliation or a bonus calculation becomes a
+    catalog, a document and a register. You can load an Excel table in, and reports export back to .xlsx. Stock,
+    accounting and payroll come later, and the small setup grows into a system for the whole
+    company<a class="fn-ref" href="#fn-erp" aria-label="Note">*</a>. The platform stays the same all along.</p>
+  <p>In a load test the base grew to a million register entries with four clients writing at once, and the trial
+    balance matched the entries with no differences at all.</p>
 </section>
 
 <section class="section">
-  <h2>Complex accounting — in one base</h2>
-  <p class="section-lead">Accounting, payroll and stock here are the platform's own mechanisms, not workarounds:
-    accounting, calculation, accumulation and information registers. That is why they combine, and there is no separate
-    product for each task. That sick leave displaces salary, and that salary is the base of a bonus, the calculation
-    register knows itself, not code around it.</p>
-  <h3 class="sub">A query asks the books in their own words</h3>
-  <p class="section-lead">The query language is half bookkeeping: it has balances and turnovers, receipt and expense,
-    turnovers between accounts, prices at a date and accruals for a period. An accountant reads such a query almost as a
-    sentence, and the platform turns it into SQL for the server itself. The rules — how a document posts, how an accrual
-    is figured — are written in the built-in language in the same words: document, register, balance.</p>
+  <h2>Stock, accounting and payroll in one base</h2>
+  <p>The platform has its own mechanisms for accounting, payroll and stock: accounting, calculation, accumulation and
+    information registers. That is why they work together, and you don't need a separate product for each job. For
+    example, the rule that sick leave displaces salary, and that salary is the base for a bonus, is set in the
+    calculation register itself. Nobody writes code for it.</p>
+  <h3 class="sub">Queries in bookkeeping terms</h3>
+  <p>The query language is half bookkeeping. It has balances and turnovers, receipt and expense, turnovers between
+    accounts, prices at a date and accruals for a period. An accountant can read a query almost like a sentence, and
+    the platform translates it into SQL for the server. Rules, such as how a document posts or how an accrual is
+    calculated, are written in the built-in language with the same words: document, register, balance.</p>
   <figure class="sheet">
     <div class="sheet-paper two">
       <div class="sheet-col">
-        <h4 class="sheet-head"><span class="step">1</span> Ask</h4>
+        <h4 class="sheet-head">Query</h4>
         <div class="sheet-body">
 <pre class="highlight"><code><span class="k">SELECT</span> T.Warehouse, T.Product,
        T.QuantityOpeningBalance, T.QuantityReceipt,
@@ -127,7 +124,7 @@ body_class: home
         </div>
       </div>
       <div class="sheet-col">
-        <h4 class="sheet-head"><span class="step">2</span> Get</h4>
+        <h4 class="sheet-head">Result</h4>
         <div class="sheet-body">
           <table class="ledger grouped">
             <thead><tr><th>Warehouse, product</th><th class="num">Opening</th><th class="num">Receipt</th><th class="num">Expense</th><th class="num">Closing</th></tr></thead>
@@ -142,125 +139,69 @@ body_class: home
         </div>
       </div>
     </div>
-    <figcaption class="sheet-caption">The same language asks for turnovers between accounts (<code>DrCrTurnovers</code>), a
-      price at a date (<code>SliceLast</code>) and the actual period of an accrual (<code>ActualActionPeriod</code>).
-      Groupings, totals and drill-down a user then does with the mouse, in the report composer.</figcaption>
+    <figcaption class="sheet-caption">The same language asks for turnovers between accounts (<code>DrCrTurnovers</code>),
+      a price at a date (<code>SliceLast</code>) and the actual period of an accrual (<code>ActualActionPeriod</code>).
+      Groupings, totals and drill-down are then set up with the mouse in the report composer.</figcaption>
   </figure>
 </section>
 
 <section class="section">
-  <h2>Grows with you</h2>
-  <p class="section-lead">You can start alone, on your own laptop, and grow without moving to another system: the same
-    application runs on one computer and on a cluster of servers.</p>
-  <ol class="path">
-    <li>
-      <h3><span class="step">1</span> You learn it yourself</h3>
-      <p>Download the archive, unpack it and add a folder in the launcher — the base is ready. Look at the
-        <a href="{{ site.demo_url }}">demo</a>: trading, payroll and accounting on made-up data, right in a browser. Go
-        through <a href="{{ '/guide/first-steps/' | relative_url }}">First steps</a> and build your first application —
-        yourself or with the assistant.</p>
-      <p class="eng"><b>For engineers.</b> A file base: the Firebird engine is in the package, no server needed;
-        Windows, Linux, macOS. <a href="{{ '/guide/installation/' | relative_url }}">Installation</a></p>
-    </li>
-    <li>
-      <h3><span class="step">2</span> You work together</h3>
-      <p>Several people work in one base, each with an account and a role, rights down to single records. A small office
-        does with the same file base.</p>
-      <p class="eng"><b>For engineers.</b> Roles, and row-level security written as code in the role; programs share a
-        file base among themselves.</p>
-    </li>
-    <li>
-      <h3><span class="step">3</span> You add a server</h3>
-      <p>Install the application server and PostgreSQL, and people work with the base from the office, from home, in a
-        browser and on a phone. The server runs as a Windows service or under systemd.</p>
-      <p class="eng"><b>For engineers.</b> <code>appcluster</code> holds one port for all the bases, each base in its own
-        <code>appserver</code> process; TLS with a certificate; the web server publishes a base at
-        <code>https://server/base/</code>. <a href="{{ '/guide/application-server/' | relative_url }}">Application server</a></p>
-    </li>
-    <li>
-      <h3><span class="step">4</span> You grow</h3>
-      <p>More bases and people — more servers: several servers can serve one base at once. A failure in one base does
-        not touch the others, and a fallen server comes back by itself.</p>
-      <p class="eng"><b>For engineers.</b> <code>Processes=N</code> in <code>server.conf</code> — N servers on a base;
-        they share sessions, locks and scheduled jobs through the base, and a job runs once for all of them.</p>
-    </li>
-  </ol>
-  <p class="assure">At every step the application stays the same: forms, reports and rules are not rewritten for the
-    next one.</p>
+  <h2>Where to start, and how it grows</h2>
+  <p>Download the archive, unpack it and add the folder in the launcher, and the base is ready. It is a file base: the
+    Firebird engine ships in the package, so there is no server to install. It runs on Windows, Linux and macOS (see
+    <a href="{{ '/guide/installation/' | relative_url }}">Installation</a>). To get a feel for it, open the
+    <a href="{{ site.demo_url }}">demo</a> with trading, payroll and accounting on made-up data, or go through
+    <a href="{{ '/guide/first-steps/' | relative_url }}">First steps</a> and build a first application, by hand or with
+    the assistant.</p>
+  <p>Several people can work in one file base, so a small office doesn't need a server. Each person has an account and
+    a role, and rights can go down to single records. That kind of restriction is written as code in the role.</p>
+  <p>The application does not change when it moves to a server; forms, reports and rules stay as they are. When people
+    need to reach the base from home, from a browser or from a phone, you install the application server and
+    PostgreSQL. The server runs as a Windows service or under systemd. <code>appcluster</code> holds one port for all
+    the bases and runs each base in its own <code>appserver</code> process. Connections use TLS with a certificate, and
+    the web server publishes a base at <code>https://server/base/</code>. The details are in
+    <a href="{{ '/guide/application-server/' | relative_url }}">Application server</a>.</p>
+  <p>If one process per base is not enough, set <code>Processes=N</code> in <code>server.conf</code> and N processes
+    serve the base at once. They share sessions, locks and scheduled jobs through the base, so a job runs once for all
+    of them. A failure in one base doesn't affect the others, and the cluster restarts a process that crashes.</p>
 </section>
 
 <section class="section">
-  <h2>What it looks like</h2>
+  <h2>Screenshots</h2>
   <div class="shots">
     <figure class="shot shot-main">
       <a href="{{ '/gallery/#workspace' | relative_url }}"><img src="{{ '/assets/img/workspace-trial-balance.png' | relative_url }}" width="1919" height="1032" loading="lazy" alt="A trial balance report"></a>
-      <figcaption>The workspace: a trial balance</figcaption>
+      <figcaption>The workspace, showing a trial balance</figcaption>
     </figure>
     <figure class="shot">
       <a href="{{ '/gallery/#browser' | relative_url }}"><picture>
         <source srcset="{{ '/assets/img/web-lots-fifo-dark.png' | relative_url }}" media="(prefers-color-scheme: dark)" width="1870" height="915">
         <img src="{{ '/assets/img/web-lots-fifo-light.png' | relative_url }}" width="1869" height="912" loading="lazy" alt="A lots-on-hand report in a browser">
       </picture></a>
-      <figcaption>In a browser: lots on hand — on a desktop and on a phone</figcaption>
+      <figcaption>Lots on hand in a browser, on a desktop and on a phone</figcaption>
     </figure>
     <figure class="shot">
       <a href="{{ '/gallery/#studio' | relative_url }}"><picture>
         <source srcset="{{ '/assets/img/studio-dashboard-dark.png' | relative_url }}" media="(prefers-color-scheme: dark)" width="1919" height="1032">
         <img loading="lazy" src="{{ '/assets/img/studio-dashboard-light.png' | relative_url }}" width="1919" height="1030" alt="A dashboard form in the studio">
       </picture></a>
-      <figcaption>The studio: where an application is built — with the mouse or with the assistant</figcaption>
+      <figcaption>The studio, where applications are built with the mouse or with the assistant</figcaption>
     </figure>
   </div>
-  <p class="teaser-more"><a href="{{ '/gallery/' | relative_url }}">All the screenshots are in the gallery</a></p>
-</section>
-
-<section class="section">
-  <h2>Why OpenES is built this way</h2>
-  <p class="section-lead">OpenES is written in C++ as one whole system, from storing the data to the screen. Here is
-    what that gives; under each point, how it is done, for engineers.</p>
-  <div class="gains three">
-    <div class="gain">
-      <h3>One meaning from the database to the screen</h3>
-      <p>A sum in a report is the same sum as in the database: no chain of different programs recalculates or rewrites
-        it on the way, and cents are not lost to rounding. So figures do not drift apart, and the system does not slide
-        from version to version.</p>
-      <p class="eng"><b>For engineers.</b> One core in C++, from storage to the form: a number (exact decimal), a date, a
-        string and a reference mean the same on the server, in the client and in the protocol; a query becomes SQL in
-        the platform, in one place; the client only draws.</p>
-    </div>
-    <div class="gain">
-      <h3>Its own where the figures rest</h3>
-      <p>The language, the queries, the calculations and the storage format — everything your data rests on — the
-        platform makes itself. Proven libraries for the network, the windows and PDF it takes ready-made, but keeps
-        inside itself. So in ten years it will start just as it does today.</p>
-      <p class="eng"><b>For engineers.</b> No .NET, Java, Node or Python is needed. The compiler and bytecode, the query
-        engine, the protocol and the storage format are its own; ASIO, Mbed TLS, expat, libharu, lunasvg and its own
-        branch of wxWidgets are submodules in the source tree; the Firebird engine ships in the package.</p>
-    </div>
-    <div class="gain">
-      <h3>Runs everywhere</h3>
-      <p>Windows, Linux, macOS — and a browser, a phone's too. One and the same application, without a separate version
-        for each system.</p>
-      <p class="eng"><b>For engineers.</b> One code base builds with MSVC, GCC and Apple Clang (Windows x64, Linux x64,
-        macOS arm64) and passes the same tests; the browser client is the same session on the server.</p>
-    </div>
-  </div>
-  <p class="assure">It is not an end in itself — the class of the task asks for it: accounting has to give the same
-    figures for years, on any machine. Engineers call such a build a vertically integrated stack: from storing the data
-    to the screen, one system, not a set of other people's products stitched together.</p>
+  <p class="teaser-more"><a href="{{ '/gallery/' | relative_url }}">More screenshots in the gallery</a></p>
 </section>
 
 <section class="section">
   <h2>For developers</h2>
-  <p class="section-lead">Under the assistant is an ordinary platform in C++20, and whatever it does can be done by hand.
-    You describe the business in metadata, write its rules in a built-in language and read its data with queries and
-    reports. The platform makes the tables, the forms and the reports, and keeps the database in step as the
-    description changes.</p>
+  <p>Under the assistant is an ordinary C++20 platform, and anything the assistant does can be done by hand. You
+    describe the application in metadata, write its rules in the built-in language and read the data with queries and
+    reports. The platform creates the tables, forms and reports, and restructures the database when the description
+    changes.</p>
 
   <figure class="sheet">
     <div class="sheet-paper">
       <div class="sheet-col">
-        <h3 class="sheet-head"><span class="step">1</span> Describe</h3>
+        <h3 class="sheet-head">Description</h3>
         <div class="sheet-body">
           <ul class="tree">
             <li><span class="kind">Catalog</span> Products
@@ -273,7 +214,7 @@ body_class: home
         </div>
       </div>
       <div class="sheet-col">
-        <h3 class="sheet-head"><span class="step">2</span> Post</h3>
+        <h3 class="sheet-head">Posting</h3>
         <div class="sheet-body">
 <pre class="highlight"><code><span class="k">procedure</span> <span class="nf">Posting</span>(Cancel, PostingMode) {
     <span class="k">foreach</span> (row <span class="k">in</span> Goods) {
@@ -287,7 +228,7 @@ body_class: home
         </div>
       </div>
       <div class="sheet-col">
-        <h3 class="sheet-head"><span class="step">3</span> Read</h3>
+        <h3 class="sheet-head">Query</h3>
         <div class="sheet-body">
 <pre class="highlight"><code><span class="k">SELECT</span> B.Product, B.QuantityBalance
 <span class="k">FROM</span> AccumulationRegister.Stock.Balance(&amp;At)
@@ -304,34 +245,46 @@ body_class: home
         </div>
       </div>
     </div>
-    <figcaption class="sheet-caption">The tables behind Goods and Stock, the receipt's form and the list of receipts come
-      from the metadata — no SQL and no window code are written. <a href="{{ '/guide/first-steps/' | relative_url }}">First steps</a>
+    <figcaption class="sheet-caption">The tables behind Goods and Stock, the receipt form and the list of receipts come
+      from the metadata, so you write no SQL and no window code. <a href="{{ '/guide/first-steps/' | relative_url }}">First steps</a>
       builds this application in about fifteen minutes.</figcaption>
   </figure>
 
+  <h3 class="sub">Why C++, and why its own components</h3>
+  <p>Accounting has to give the same figures for years, on any machine. So OpenES runs one C++ core on the server and
+    in the client: a number (exact decimal), a date, a string and a reference mean the same thing everywhere, and the
+    platform translates queries into SQL in one place. A sum in a report is the sum in the database. Nothing
+    recalculates it on the way, and no cents are lost to rounding.</p>
+  <p>The language, the compiler and bytecode, the query engine, the protocol and the storage format were written for
+    OpenES. For networking, TLS, XML, PDF, SVG and windows it uses existing libraries (ASIO, Mbed TLS, expat, libharu,
+    lunasvg and its own branch of wxWidgets), kept as submodules in the source tree, and the Firebird engine ships in
+    the package. It needs no .NET, Java, Node or Python. The aim is that in ten years it still starts the way it does
+    today.</p>
+  <p>The same code builds with MSVC, GCC and Apple Clang (Windows x64, Linux x64, macOS arm64) and passes the same
+    tests. The browser client works with the same session on the server, so an application has no separate web
+    version.</p>
+
   <h3 class="sub">What is inside</h3>
-  <dl class="inside">
-    <div><dt>An assistant at work</dt><dd>A built-in MCP server: an AI assistant reads, builds and checks an application with the rights of the person who let it in, and every call is journalled.</dd></div>
-    <div><dt>Registers</dt><dd>Information, accumulation, accounting — a chart of accounts and double entry — and calculation for payroll.</dd></div>
-    <div><dt>Query language</dt><dd>SELECT over business objects and the registers' balances and turnovers. It runs as SQL on the server, or in memory with the same answer.</dd></div>
-    <div><dt>Report composer</dt><dd>Groupings, totals, cross tables, drill-down to the records, and each user's saved settings. Prints, and exports to Excel and Word.</dd></div>
-    <div><dt>The language</dt><dd>C-flavoured CES, or keyword-fenced VES: one compiler to bytecode, with lambdas, exceptions and LINQ.</dd></div>
+  <dl class="rows small">
+    <div><dt>AI assistant</dt><dd>A built-in MCP server. The assistant reads, builds and checks an application with the rights of the person who let it in, and every call is written to the journal.</dd></div>
+    <div><dt>Registers</dt><dd>Information, accumulation, accounting (a chart of accounts and double entry) and calculation for payroll.</dd></div>
+    <div><dt>Query language</dt><dd>SELECT over business objects and the registers' balances and turnovers. It runs as SQL on the server or in memory, with the same answer.</dd></div>
+    <div><dt>Report composer</dt><dd>Groupings, totals, cross tables, drill-down to the records, and saved settings for each user. Printing, and export to Excel and Word.</dd></div>
+    <div><dt>Built-in language</dt><dd>C-flavoured CES, or VES with keywords. Both go through one compiler to bytecode, with lambdas, exceptions and LINQ.</dd></div>
     <div><dt>Studio</dt><dd>Metadata tree, form designer, code editor with completion, query constructor, remote debugger and a git panel.</dd></div>
-    <div><dt>Access rights</dt><dd>Rights per role, and row-level security written as code in the role. It fails closed.</dd></div>
-    <div><dt>Server and cluster</dt><dd>A server process per base; the cluster restarts one that falls, and the other bases do not notice. Firebird and PostgreSQL.</dd></div>
-    <div><dt>Browser</dt><dd>The same application in a browser, on a desktop and on a phone. The server holds the session; the client only draws.</dd></div>
+    <div><dt>Access rights</dt><dd>Rights per role, with access to records restricted by code in the role. When in doubt, access is denied.</dd></div>
   </dl>
 </section>
 
 <section class="section licence">
   <h2>License</h2>
-  <p>OpenES is source-available, not open source, under the PolyForm Noncommercial License 1.0.0. Studying it, evaluating
-    it — a business deciding whether to build on it included — and any noncommercial use are free. Earning money with it
-    needs a license.</p>
+  <p>The source code of OpenES is available under the PolyForm Noncommercial License 1.0.0, which is not an
+    open-source license. Studying and evaluating OpenES is free, including for a business deciding whether to build on
+    it, and so is any noncommercial use. Making money with it requires a license.</p>
   <p><a href="{{ site.repository_url }}/blob/develop/LICENSE.md">The license and what it allows</a></p>
 </section>
 
 <aside class="section footnote" id="fn-erp">
-  <p>* ERP-class tasks included. It has a low-code of its own, too: a DSL — the built-in language an application's
-    rules are written in.</p>
+  <p>* Including ERP-class work. It has a low-code of its own, too: a DSL, the built-in language in which an
+    application's rules are written.</p>
 </aside>
