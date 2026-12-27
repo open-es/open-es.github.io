@@ -22,6 +22,8 @@ permalink: /uk/guide/installation/
 
 Цей посібник описує нічну збірку. У `v2.0.0-preview.1` Application Studio — це `designer-thin`, Application Workspace —
 `enterprise-thin`, а програма виконання коду — `codeRunner`; кнопки програми запуску — *Enterprise*, *Web* і *Designer*.
+Попередній випуск відкриває базу PostgreSQL напряму, параметрами `--server`, `--dbport`, `--db`, `--user` і
+`--password`; пізніші збірки відкривають її через [кластер застосунків](../application-server/).
 
 Кожен пакет містить усе, що потрібно програмам: рушій бази даних Firebird,
 клієнт PostgreSQL і переклади інтерфейсу. Більше нічого встановлювати не треба.
@@ -35,8 +37,8 @@ permalink: /uk/guide/installation/
 
 ## Linux x64
 
-Потрібні Ubuntu 22.04, Debian 12 або новіші та GTK 3 (`libgtk-3-0`). Для бази PostgreSQL також
-потрібен `libpq5`.
+Потрібні Ubuntu 22.04, Debian 12 або новіші та GTK 3 (`libgtk-3-0`). На комп'ютері,
+який обслуговує базу PostgreSQL, потрібен ще `libpq5`.
 
 ```bash
 tar xzf oes-nightly-linux-x64.tar.gz
@@ -65,8 +67,9 @@ cd oes
 | `appstudio` | Application Studio: будує застосунок і записує його в базу даних; див. [Application Studio](../studio/) |
 | `appworkspace` | Application Workspace: сам застосунок, що працює в базі |
 | `appcluster` | Обслуговує бази без вікна, по серверному процесу на базу; див. [Сервер застосунків](../application-server/) |
+| `appcluster-console` | Зберігає список кластерів: додає і прибирає їхні бази, запускає і зупиняє їх, показує, хто працює |
 | `appcluster-tray` | Показує сервери кластера і запускає, зупиняє або перезапускає їх |
-| `appserver` | Сервер, який кластер запускає для бази; вручну він лише запечатує пароль |
+| `appserver` | Сервер, який кластер запускає для бази; вручну він лише запечатує пароль або перевіряє, чи відкривається база |
 | `webserver` | Віддає застосунок у браузер |
 | `coderunner` | Написання й виконання скрипту окремо, без бази та метаданих |
 | `_fb/` | Рушій Firebird. Тримайте його поруч із програмами |
@@ -79,11 +82,9 @@ cd oes
 | Параметр | Значення |
 |---|---|
 | `--file=<folder>` | Файлова база: папка, у якій вона лежить |
-| `--address=oes://<host>[:port]/<base>` | База, яку обслуговує сервер застосунків (через TLS: `oess://`) |
+| `--address=oes://<host>[:port]/<base>` | База PostgreSQL або Firebird, яку обслуговує кластер застосунків (через TLS: `oess://`) |
 | `--address=https://<host>[:port]/<base>/` | База, яку публікує веб-сервер, за адресою, як її показує браузер |
 | `--trusted=<file.pem>` | Для `oess://`: центри сертифікації, яким довіряти замість системного сховища |
-| `--server=<host>` `--dbport=<port>` `--db=<name>` | База PostgreSQL |
-| `--user=<name>` `--password=<secret>` | Вхід до СУБД (PostgreSQL) |
 | `--ibuser=<name>` `--ibpwd=<secret>` | Користувач самої бази |
 | `--locale=en\|ru\|uk` | Мова інтерфейсу |
 

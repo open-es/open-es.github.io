@@ -30,7 +30,7 @@ the folder whole.
 
 ### Linux: `error while loading shared libraries: libgtk-3.so.0`
 
-Install GTK 3: `sudo apt install libgtk-3-0`. A PostgreSQL base also needs `libpq5`.
+Install GTK 3: `sudo apt install libgtk-3-0`. The machine that serves a PostgreSQL base also needs `libpq5`.
 
 ### A file base does not open
 

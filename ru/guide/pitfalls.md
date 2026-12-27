@@ -30,7 +30,7 @@ macOS помещает в карантин каждый файл загрузк�
 
 ### Linux: `error while loading shared libraries: libgtk-3.so.0`
 
-Установите GTK 3: `sudo apt install libgtk-3-0`. Для базы PostgreSQL также нужен `libpq5`.
+Установите GTK 3: `sudo apt install libgtk-3-0`. На компьютере, который обслуживает базу PostgreSQL, нужен ещё `libpq5`.
 
 ### Файловая база не открывается
 

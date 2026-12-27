@@ -15,8 +15,27 @@ in by, and carries each client to a server of its base. Firebird and PostgreSQL 
 side. A fault in one base's server ends that process alone: the cluster starts it again, and the other
 bases do not notice.
 
-Started by hand, it logs to its console and runs until Ctrl+C. It can also run as a Windows service or
-under systemd. `appcluster-tray` shows its servers and steers them.
+Started by hand, it logs to its console and runs until Ctrl+C or until its window is closed. It can also
+run as a Windows service or under systemd. `appcluster-console` adds and removes the bases of a cluster;
+`appcluster-tray` shows its servers and starts, stops or restarts them.
+
+## Adding a base
+
+1. Open `appcluster-console` on the cluster's machine. It finds the cluster by the server folder. If the
+   cluster is not running, press **Start**; the first start writes `server.conf`.
+2. Press **Add a base...** and enter the name clients will ask for, the kind of the base and where it lives.
+   A Firebird base gets a folder of its own in the server folder unless you name another one. For PostgreSQL,
+   enter the database server, the database, its user and the password.
+3. For a new base, tick **create the base when there is none**. The PostgreSQL user then needs the right to
+   create databases (`CREATEDB`).
+
+The cluster opens the base before it keeps it. If the base does not open, the console says why and `server.conf`
+stays as it was. A new base is empty: open it in the studio by its address and build or load an application there.
+Removing a base from the cluster stops its servers and leaves its data alone.
+
+A cluster can be managed from another machine too. It needs a certificate (below) and an administrator, whom you
+add on the cluster's own machine, in the console or with `appcluster --set-administrator=<name>`. In the console on
+the other machine, press **Add a cluster...** and enter its address and the administrator's name.
 
 ## The server folder
 
@@ -24,9 +43,12 @@ under systemd. `appcluster-tray` shows its servers and steers them.
 <server folder>/          by default: "server" beside appcluster
   server.conf             Host and Port; one group per base
   server.key              this installation's key, made at the first start
+  administrators.conf     who may manage the cluster from another machine
   cluster.token           the control socket's key, while the cluster runs
   <Id>/                   one folder per base: its journal and infobase.conf
 ```
+
+The console writes `server.conf`; it can be edited by hand as well.
 
 ```ini
 Port=7373
@@ -52,18 +74,16 @@ Processes=2
 | `Kind` | `firebird` or `postgresql` |
 | `Path` | Firebird: the base's folder |
 | `Server`, `Port`, `Database`, `User`, `Password` | PostgreSQL: the connection |
-| `IbUser`, `IbPassword` | The base's own user the server logs in as |
 | `Processes` | How many servers serve this base side by side; 1 if absent |
 | `Id` | Assigned at the first start and written back; leave it alone |
 
 ## Passwords
 
 Passwords are sealed with the installation's key (AES-256-GCM); a password written as plain
-text is refused. Seal one from the keyboard:
+text is refused. The console seals the password you enter. To seal one without it, type it at the keyboard:
 
 ```bash
-appserver --set-password=stock/Password
-appserver --set-password=stock/IbPassword
+appserver --set-password=stock
 ```
 
 Keep `server.key` with `server.conf`: a sealed value does not open without it.
@@ -76,11 +96,14 @@ Keep `server.key` with `server.conf`: a sealed value does not open without it.
 | `--locale=<code>` | The language of console messages |
 | `--install` / `--uninstall` | Make it a Windows service, or remove the service (as an administrator) |
 | `--service` | Run as a service: under the Windows service manager, or from a systemd unit |
+| `--set-administrator=<name>` | Add an administrator of the cluster, or change the password of one |
 
 ## Rules
 
-- The studio creates a base and its tables. The servers open existing bases and do not
-  create them.
+- Only the servers connect to PostgreSQL. The studio and the workspace connect to the cluster, and the
+  database's address, user and password stay in `server.conf`.
+- A server has no account in the base it serves. The list of active users shows people, jobs and requests, and
+  not the server.
 - Servers and file-base programs do not share a base. Servers share a base with each other, and
   programs that open a file base share it with each other, but a server is refused a base a
   file-base program holds, and the reverse.

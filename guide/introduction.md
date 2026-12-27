@@ -54,7 +54,7 @@ the workspace under its debugger.
 | Kind | Where | For |
 |---|---|---|
 | File base | A folder on disk. The Firebird engine ships inside the package, so there is no server to install | Development, a single user, a small office |
-| PostgreSQL base | A PostgreSQL server you run | Several users, production |
+| PostgreSQL base | A PostgreSQL server you run, opened through the application cluster | Several users, production |
 
 The [application cluster](../application-server/) serves many bases, Firebird and PostgreSQL
 together, from one server folder. Each base runs in a server process of its own.

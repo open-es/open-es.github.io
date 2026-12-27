@@ -22,6 +22,8 @@ permalink: /guide/installation/
 
 This guide follows the nightly. In `v2.0.0-preview.1` the studio is `designer-thin`, the workspace
 `enterprise-thin` and the code runner `codeRunner`; the launcher's buttons are *Enterprise*, *Web* and *Designer*.
+The preview opens a PostgreSQL base directly, with `--server`, `--dbport`, `--db`, `--user` and `--password`; later
+builds open it through the [application cluster](../application-server/).
 
 Each package contains everything the programs need: the Firebird database engine, the
 PostgreSQL client and the interface translations. Nothing else has to be installed.
@@ -35,8 +37,8 @@ The programs are not code-signed. If SmartScreen stops them, click **More info**
 
 ## Linux x64
 
-Requires Ubuntu 22.04, Debian 12 or newer, and GTK 3 (`libgtk-3-0`). A PostgreSQL base also
-needs `libpq5`.
+Requires Ubuntu 22.04, Debian 12 or newer, and GTK 3 (`libgtk-3-0`). The machine that
+serves a PostgreSQL base also needs `libpq5`.
 
 ```bash
 tar xzf oes-nightly-linux-x64.tar.gz
@@ -65,8 +67,9 @@ cd oes
 | `appstudio` | The studio: builds the application and writes it into the database; see [The studio](../studio/) |
 | `appworkspace` | The workspace: the application itself, working in the base |
 | `appcluster` | Serves bases without a window, a server process per base; see [Application server](../application-server/) |
+| `appcluster-console` | Keeps a list of clusters: adds and removes their bases, starts and stops them, shows who is working |
 | `appcluster-tray` | Shows the cluster's servers and starts, stops or restarts them |
-| `appserver` | The server the cluster starts for a base; by hand it only seals a password |
+| `appserver` | The server the cluster starts for a base; by hand it only seals a password or checks that a base opens |
 | `webserver` | Serves the application to a browser |
 | `coderunner` | Writes and runs a script on its own, with no base and no metadata |
 | `_fb/` | The Firebird engine. Keep it beside the programs |
@@ -79,11 +82,9 @@ cd oes
 | Option | Meaning |
 |---|---|
 | `--file=<folder>` | A file base: the folder that holds it |
-| `--address=oes://<host>[:port]/<base>` | A base an application server serves (`oess://` over TLS) |
+| `--address=oes://<host>[:port]/<base>` | A base an application cluster serves, PostgreSQL or Firebird (`oess://` over TLS) |
 | `--address=https://<host>[:port]/<base>/` | A base a web server publishes, by its address as a browser shows it |
 | `--trusted=<file.pem>` | For `oess://`: the authorities to trust instead of the system's store |
-| `--server=<host>` `--dbport=<port>` `--db=<name>` | A PostgreSQL base |
-| `--user=<name>` `--password=<secret>` | The DBMS login (PostgreSQL) |
 | `--ibuser=<name>` `--ibpwd=<secret>` | A user of the base itself |
 | `--locale=en\|ru\|uk` | The interface language |
 
